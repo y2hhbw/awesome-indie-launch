@@ -1,7 +1,7 @@
 # Launch Platforms (Markdown)
 
-- Total entries: 222
-- Last updated: 2026-03-04
+- Total entries: 223
+- Last updated: 2026-12-23
 
 ## Platform List
 
@@ -51,6 +51,7 @@
 | Launch Cab | https://launch.cab/ |
 | Launchigniter | https://launchigniter.com/ |
 | Launching Next | https://www.launchingnext.com/ |
+| LaunchMention | https://launchmention.com/ |
 | Launch Vibe | https://www.launchvibe.app/ |
 | Llm Relevance | https://llmrelevance.com/ |
 | Madewithbolt | https://madewithbolt.com/ |
