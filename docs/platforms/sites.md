@@ -72,7 +72,7 @@
 | Product Hunt | https://www.producthunt.com/ |
 | Promote Project | https://www.promoteproject.com/ |
 | Proofstories | https://proofstories.io/directory |
-| Rankinpublic Xyz | https://rankinpublic.xyz/ |
+| RankInPublic (DR 55, Keyless Agent API) | https://rankinpublic.xyz/agents |
 | Rankyourai | https://rankyourai.com/ |
 | Reddit | https://www.reddit.com/ |
 | Resource Fyi | https://resource.fyi/ |
