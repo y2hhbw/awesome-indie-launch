@@ -1,7 +1,7 @@
 # Launch Platforms (Markdown)
 
-- Total entries: 222
-- Last updated: 2026-03-04
+- Total entries: 223
+- Last updated: 2026-12-30
 
 ## Platform List
 
@@ -14,6 +14,7 @@
 | Aiwith Me | https://aiwith.me/ |
 | Alternative Me | https://alternative.me/ |
 | Alternativeto | https://alternativeto.net/ |
+| Altworthy | https://altworthy.com/submit |
 | Angellist | https://angel.co/ |
 | Appalist | https://appalist.com/ |
 | Aura | https://auraplusplus.com/ |
