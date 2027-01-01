@@ -1,7 +1,7 @@
 # Launch Platforms (Markdown)
 
-- Total entries: 222
-- Last updated: 2026-03-04
+- Total entries: 225
+- Last updated: 2027-01-01
 
 ## Platform List
 
@@ -81,9 +81,11 @@
 | Saashunt | https://saashunt.best/ |
 | Saaspa Ge | https://www.saaspa.ge/ |
 | Saassy Board | https://saassy-board.com/ |
+| SellerKit | https://sellerkit.dev/ |
 | Shipyard Hq | https://shipyardhq.dev/ |
 | Shipybara | https://shipybara.com/ |
 | Sideprojectors | https://www.sideprojectors.com/ |
+| SiteRoam | https://siteroam.app/ |
 | Softwareworld | https://www.softwareworld.co/ |
 | Solopush | https://solopush.com/ |
 | Sourceforge | https://sourceforge.net/ |
@@ -112,6 +114,7 @@
 | Toolhub | https://toolhub.me/ |
 | Toollist | https://toollist.ai/ |
 | Toolpilot | https://www.toolpilot.ai/ |
+| ToolRadar | https://toolradar.dev/ |
 | Toolsfine | https://toolsfine.com/ |
 | Top10 | https://top10.now/ |
 | Trustmrr | https://trustmrr.com/ |
